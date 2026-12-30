@@ -51,7 +51,7 @@ jobs:
       - name: Import project resources
         run: godot --headless --import
 
-      - name: Export debug APK (preset: Android)
+      - name: "Export debug APK (preset: Android)"
         run: |
           mkdir -p build/android
           godot --headless --export-debug "Android" build/android/life-sim-debug.apk
