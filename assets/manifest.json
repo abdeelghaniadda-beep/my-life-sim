@@ -1,0 +1,334 @@
+{
+  "version": "0.1",
+  "style": "16-32bit-pixel-art",
+  "assets": [
+    {
+      "filename": "char_player_idle_48x64.png",
+      "category": "character",
+      "view": "side",
+      "width": 48,
+      "height": 64,
+      "description": "Player standing idle with detailed buttoned jacket and pockets"
+    },
+    {
+      "filename": "char_player_walk_48x64.png",
+      "category": "character",
+      "view": "side",
+      "width": 192,
+      "height": 64,
+      "description": "4-frame horizontal walk cycle spritesheet (48x64 per frame)"
+    },
+    {
+      "filename": "char_player_sleep_64x48.png",
+      "category": "character",
+      "view": "side",
+      "width": 64,
+      "height": 48,
+      "description": "Player lying in bed under blanket"
+    },
+    {
+      "filename": "char_player_face_closeup_128x128.png",
+      "category": "character",
+      "view": "ui",
+      "width": 128,
+      "height": 128,
+      "description": "Close-up front face for the Sink mirror mini-game"
+    },
+    {
+      "filename": "side_apt_wall_bg_64x64.png",
+      "category": "environment",
+      "view": "side",
+      "width": 64,
+      "height": 64,
+      "description": "Tileable warm plaster apartment wall"
+    },
+    {
+      "filename": "side_apt_floor_64x32.png",
+      "category": "environment",
+      "view": "side",
+      "width": 64,
+      "height": 32,
+      "description": "Tileable wood plank floor"
+    },
+    {
+      "filename": "side_apt_bathroom_wall_64x64.png",
+      "category": "environment",
+      "view": "side",
+      "width": 64,
+      "height": 64,
+      "description": "Tileable ceramic bathroom wall"
+    },
+    {
+      "filename": "side_apt_window_64x64.png",
+      "category": "environment",
+      "view": "side",
+      "width": 64,
+      "height": 64,
+      "description": "Apartment window showing morning sky"
+    },
+    {
+      "filename": "side_apt_door_48x80.png",
+      "category": "environment",
+      "view": "side",
+      "width": 48,
+      "height": 80,
+      "description": "Closed apartment front door"
+    },
+    {
+      "filename": "side_apt_wall_decor_32x32.png",
+      "category": "environment",
+      "view": "side",
+      "width": 32,
+      "height": 32,
+      "description": "Framed wall poster decor"
+    },
+    {
+      "filename": "side_apt_bed_80x48.png",
+      "category": "station",
+      "view": "side",
+      "width": 80,
+      "height": 48,
+      "description": "Side-view bed with pillow and blue blanket"
+    },
+    {
+      "filename": "side_apt_fridge_closed_48x80.png",
+      "category": "station",
+      "view": "side",
+      "width": 48,
+      "height": 80,
+      "description": "Closed refrigerator"
+    },
+    {
+      "filename": "side_apt_sink_48x64.png",
+      "category": "station",
+      "view": "side",
+      "width": 48,
+      "height": 64,
+      "description": "Bathroom sink with faucet and wall mirror"
+    },
+    {
+      "filename": "side_apt_toilet_40x48.png",
+      "category": "station",
+      "view": "side",
+      "width": 40,
+      "height": 48,
+      "description": "Bathroom toilet"
+    },
+    {
+      "filename": "side_apt_shower_56x80.png",
+      "category": "station",
+      "view": "side",
+      "width": 56,
+      "height": 80,
+      "description": "Shower stall with curtain and showerhead"
+    },
+    {
+      "filename": "side_apt_tv_stand_64x48.png",
+      "category": "station",
+      "view": "side",
+      "width": 64,
+      "height": 48,
+      "description": "TV on wooden stand (off)"
+    },
+    {
+      "filename": "side_apt_tv_on_64x48.png",
+      "category": "station",
+      "view": "side",
+      "width": 128,
+      "height": 48,
+      "description": "2-frame animated glowing TV screen"
+    },
+    {
+      "filename": "ui_fridge_open_bg_320x480.png",
+      "category": "ui",
+      "view": "overlay",
+      "width": 320,
+      "height": 480,
+      "description": "Open fridge interior shelves background"
+    },
+    {
+      "filename": "ui_mirror_frame_256x256.png",
+      "category": "ui",
+      "view": "overlay",
+      "width": 256,
+      "height": 256,
+      "description": "Bathroom mirror frame for Sink mini-game"
+    },
+    {
+      "filename": "ui_water_splash_32x32.png",
+      "category": "ui",
+      "view": "particle",
+      "width": 32,
+      "height": 32,
+      "description": "Water droplet splash particle"
+    },
+    {
+      "filename": "ui_shower_body_160x320.png",
+      "category": "ui",
+      "view": "overlay",
+      "width": 160,
+      "height": 320,
+      "description": "2D body silhouette for Shower scrubbing mini-game"
+    },
+    {
+      "filename": "ui_dirt_spot_32x32.png",
+      "category": "ui",
+      "view": "particle",
+      "width": 32,
+      "height": 32,
+      "description": "Dirt smudge overlay for Shower mini-game"
+    },
+    {
+      "filename": "ui_soap_bubble_24x24.png",
+      "category": "ui",
+      "view": "particle",
+      "width": 24,
+      "height": 24,
+      "description": "Soap bubble particle for Shower mini-game"
+    },
+    {
+      "filename": "ui_phone_frame_240x420.png",
+      "category": "ui",
+      "view": "overlay",
+      "width": 240,
+      "height": 420,
+      "description": "Smartphone bezel frame for Phone overlay"
+    },
+    {
+      "filename": "item_food_apple_32x32.png",
+      "category": "item",
+      "view": "ui",
+      "width": 32,
+      "height": 32,
+      "description": "Apple (small Hunger boost)"
+    },
+    {
+      "filename": "item_food_sandwich_32x32.png",
+      "category": "item",
+      "view": "ui",
+      "width": 32,
+      "height": 32,
+      "description": "Sandwich (medium Hunger boost)"
+    },
+    {
+      "filename": "item_food_leftovers_32x32.png",
+      "category": "item",
+      "view": "ui",
+      "width": 32,
+      "height": 32,
+      "description": "Takeout meal box (large Hunger boost)"
+    },
+    {
+      "filename": "item_drink_water_32x32.png",
+      "category": "item",
+      "view": "ui",
+      "width": 32,
+      "height": 32,
+      "description": "Water bottle (large Thirst boost)"
+    },
+    {
+      "filename": "item_drink_juice_32x32.png",
+      "category": "item",
+      "view": "ui",
+      "width": 32,
+      "height": 32,
+      "description": "Juice carton (medium Thirst + small Energy boost)"
+    },
+    {
+      "filename": "ui_icon_hunger_24x24.png",
+      "category": "hud",
+      "view": "ui",
+      "width": 24,
+      "height": 24,
+      "description": "Hunger meter icon"
+    },
+    {
+      "filename": "ui_icon_thirst_24x24.png",
+      "category": "hud",
+      "view": "ui",
+      "width": 24,
+      "height": 24,
+      "description": "Thirst meter icon"
+    },
+    {
+      "filename": "ui_icon_energy_24x24.png",
+      "category": "hud",
+      "view": "ui",
+      "width": 24,
+      "height": 24,
+      "description": "Energy meter icon"
+    },
+    {
+      "filename": "ui_icon_hygiene_24x24.png",
+      "category": "hud",
+      "view": "ui",
+      "width": 24,
+      "height": 24,
+      "description": "Hygiene meter icon"
+    },
+    {
+      "filename": "ui_icon_bladder_24x24.png",
+      "category": "hud",
+      "view": "ui",
+      "width": 24,
+      "height": 24,
+      "description": "Bladder meter icon"
+    },
+    {
+      "filename": "ui_icon_cash_24x24.png",
+      "category": "hud",
+      "view": "ui",
+      "width": 24,
+      "height": 24,
+      "description": "Cash bill icon"
+    },
+    {
+      "filename": "ui_icon_card_24x24.png",
+      "category": "hud",
+      "view": "ui",
+      "width": 24,
+      "height": 24,
+      "description": "Bank/debit card icon"
+    },
+    {
+      "filename": "ui_icon_phone_32x32.png",
+      "category": "hud",
+      "view": "ui",
+      "width": 32,
+      "height": 32,
+      "description": "Phone button icon for action drawer"
+    },
+    {
+      "filename": "ui_btn_arrow_left_48x48.png",
+      "category": "hud",
+      "view": "ui",
+      "width": 48,
+      "height": 48,
+      "description": "Touch control Left arrow"
+    },
+    {
+      "filename": "ui_btn_arrow_right_48x48.png",
+      "category": "hud",
+      "view": "ui",
+      "width": 48,
+      "height": 48,
+      "description": "Touch control Right arrow"
+    },
+    {
+      "filename": "ui_btn_interact_64x64.png",
+      "category": "hud",
+      "view": "ui",
+      "width": 64,
+      "height": 64,
+      "description": "Context-sensitive Interact button"
+    },
+    {
+      "filename": "ui_btn_drawer_toggle_48x24.png",
+      "category": "hud",
+      "view": "ui",
+      "width": 48,
+      "height": 24,
+      "description": "Bottom action drawer toggle button"
+    }
+  ]
+}
